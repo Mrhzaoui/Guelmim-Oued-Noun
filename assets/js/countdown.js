@@ -5,8 +5,9 @@ let countdownInterval = null;
 
 export async function initCountdown() {
   try {
-    // Load config
-    const response = await fetch('./data/config.json');
+    // Load config with cache busting
+    const timestamp = new Date().getTime();
+    const response = await fetch(`./data/config.json?v=${timestamp}`);
     const config = await response.json();
     
     const eventDate = new Date(config.eventStart);
