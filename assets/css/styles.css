@@ -453,19 +453,30 @@ img[data-src] {
 }
 
 .nav-link--live {
-  background-color: #dc2626;
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
   color: #ffffff !important;
   font-weight: 600;
   padding: 0.5rem 1.25rem;
-  border-radius: 0.5rem;
+  border-radius: 2rem;
   box-shadow: 0 2px 8px rgba(220, 38, 38, 0.3);
+  animation: pulse-live 2s ease-in-out infinite;
+}
+
+@keyframes pulse-live {
+  0%, 100% {
+    box-shadow: 0 2px 8px rgba(220, 38, 38, 0.3);
+  }
+  50% {
+    box-shadow: 0 4px 16px rgba(220, 38, 38, 0.6);
+  }
 }
 
 .nav-link--live:hover {
-  background-color: #b91c1c;
+  background: linear-gradient(135deg, #b91c1c 0%, #991b1b 100%);
   color: #ffffff !important;
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(220, 38, 38, 0.5);
+  animation: none;
 }
 
 /* Hamburger Menu */
@@ -575,16 +586,17 @@ img[data-src] {
   }
   
   .nav-link--live {
-    background-color: #dc2626;
+    background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
     color: #ffffff !important;
     border-left: 4px solid #991b1b;
     margin: 0.5rem 1rem;
     border-radius: 0.5rem;
     border-bottom: none;
+    font-weight: 600;
   }
   
   .nav-link--live:hover {
-    background-color: #b91c1c;
+    background: linear-gradient(135deg, #b91c1c 0%, #991b1b 100%);
     padding-left: 2rem;
   }
   
@@ -982,12 +994,25 @@ img[data-src] {
   color: var(--color-primary-dark);
   font-size: var(--font-size-xl);
   font-weight: 700;
+  margin-bottom: var(--spacing-sm);
+}
+
+.countdown-subtitle {
+  color: var(--color-accent);
+  font-size: var(--font-size-lg);
+  font-weight: 600;
   margin-bottom: var(--spacing-lg);
+  text-align: center;
 }
 
 @media (min-width: 768px) {
   .countdown-section .section-title {
     font-size: var(--font-size-2xl);
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .countdown-subtitle {
+    font-size: var(--font-size-xl);
     margin-bottom: var(--spacing-xl);
   }
 }
@@ -1630,7 +1655,7 @@ img[data-src] {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--spacing-lg);
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 0 auto;
   padding: 0 var(--spacing-md);
 }
@@ -1643,8 +1668,8 @@ img[data-src] {
 
 @media (min-width: 1024px) {
   .speakers-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: var(--spacing-xl);
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
   }
 }
 
