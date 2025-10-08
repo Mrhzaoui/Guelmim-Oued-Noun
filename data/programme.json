@@ -34,6 +34,11 @@
           "description": ""
         },
         {
+          "time": "11H30 - 11H45",
+          "title": "Présentation des atouts et du potentiel de la région",
+          "description": "Par M. Mohamed ASSOUSS, Directeur du Centre Régional d'Investissement Guelmim-Oued Noun"
+        },
+        {
           "time": "11H30 - 12H00",
           "title": "Focus 1 - Infrastructures & Intégration nationale",
           "description": "Connectivité stratégique : infrastructures au service d'une intégration nationale résiliente"
@@ -86,6 +91,11 @@
         {
           "time": "16H30 - 18H00",
           "title": "Networking Business to Business (B-to-B)",
+          "description": ""
+        },
+        {
+          "time": "20H00 - 22H00",
+          "title": "Cocktail dinatoire et networking",
           "description": ""
         }
       ]
