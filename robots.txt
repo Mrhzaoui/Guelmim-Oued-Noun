@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://votre-domaine.com/sitemap.xml
+
+# Disallow admin or backend paths (if any)
+# Disallow: /admin/
+# Disallow: /api/

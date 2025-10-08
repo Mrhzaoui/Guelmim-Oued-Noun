@@ -1,0 +1,32 @@
+{
+  "site": {
+    "title": "Guelmim-Oued Noun Investor Day - 2ème Édition",
+    "description": "Vous êtes un investisseur ou un opérateur économique ? Rejoignez l'Investor Day GON - 2ème édition ! Énergies renouvelables, Infrastructure, Agriculture, Économie bleue.",
+    "keywords": "Guelmim, Oued Noun, Investor Day, investissement, hydrogène vert, économie bleue, agriculture durable, énergies renouvelables"
+  },
+  "hero": {
+    "title": "GUELMIM-OUED NOUN",
+    "subtitle": "INVESTOR DAY - 2ÈME ÉDITION",
+    "date": "DÉCEMBRE 2025",
+    "location": "Guelmim, Maroc",
+    "ctaInscription": "INSCRIPTION",
+    "ctaLive": "SUIVRE LE LIVE"
+  },
+  "contexte": {
+    "title": "Contexte de l'événement",
+    "text": "Guelmim-Oued Noun (GON), située au sud du Maroc à la jonction du Sahara, de l'Atlantique et du Haut Atlas, occupe une position géopolitique et économique stratégique. Proximité avec le port stratégique de Tarfaya et les futurs pôles logistiques de Dakhla Atlantique. Position sur le corridor transsaharien Tanger-Lagos, soutenu par la CEA et l'Union africaine. Potentiel solaire et éolien élevé pour projets d'hydrogène vert (Green H₂ Valley), littoral Atlantique riche en biodiversité marine et terres agricoles (arganeraies, oasis, dattiers) pour agriculture résiliente."
+  },
+  "president": {
+    "name": "Mme Mbarka BOUAIDA",
+    "title": "Présidente, Région Guelmim Oued Noun",
+    "image": "Mme Mbarka BOUAIDA.png",
+    "shortIntro": "Le Programme de Développement Régional constitue un modèle ambitieux qui place la durabilité au cœur des préoccupations. GON se positionne comme région pionnière dans la transition écologique.",
+    "speechFile": "president-speech.md"
+  },
+  "slides": [
+    {
+      "image": "Investor day.png",
+      "alt": "Guelmim-Oued Noun Investor Day - 2ème Édition"
+    }
+  ]
+}

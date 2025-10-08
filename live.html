@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Suivez en direct le Guelmim-Oued Noun Investor Day">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Live - Guelmim-Oued Noun Investor Day">
+  <meta property="og:description" content="Événement en direct - 26 Octobre 2025">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./images/live-thumbnail.jpg">
+  
+  <title>Live - Guelmim-Oued Noun Investor Day</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <link rel="icon" type="image/png" href="./images/logo.png">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <a href="./index.html">
+            <img src="./images/logo.png" alt="Logo Guelmim-Oued Noun Investor Day" width="120" height="60">
+          </a>
+        </div>
+        <nav class="nav" aria-label="Navigation principale">
+          <ul class="nav-list">
+            <li><a href="./index.html" class="nav-link">Accueil</a></li>
+            <li><a href="./index.html#contexte" class="nav-link">Contexte</a></li>
+            <li><a href="./index.html#president" class="nav-link">Mot de la Présidente</a></li>
+            <li><a href="./index.html#programme" class="nav-link">Programme</a></li>
+            <li><a href="./index.html#speakers" class="nav-link">Intervenants</a></li>
+            <li><a href="./live.html" class="nav-link nav-link--live nav-link--active">Live</a></li>
+            <li><a href="./contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="mobile-menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Live Section -->
+  <section class="live-section">
+    <div class="container">
+      <h1 class="page-title">Événement en direct</h1>
+      
+      <div class="live-info">
+        <p class="live-info__date">
+          <strong>Date :</strong> <span id="liveDate">26 Octobre 2025</span>
+        </p>
+        <p class="live-info__time">
+          <strong>Horaire :</strong> <span id="liveTime">09:30 - 18:00 (GMT+1)</span>
+        </p>
+      </div>
+
+      <!-- YouTube Embed Container -->
+      <div class="video-container" id="videoContainer">
+        <div class="video-placeholder" id="videoPlaceholder">
+          <div class="video-placeholder__content">
+            <svg class="video-placeholder__icon" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+            <h2 class="video-placeholder__title">Diffusion en direct</h2>
+            <p class="video-placeholder__text">Cliquez sur le bouton ci-dessous pour charger la vidéo en direct</p>
+            <button class="btn btn--primary" id="loadVideoBtn">Charger la vidéo</button>
+          </div>
+        </div>
+        
+        <!-- YouTube iframe will be loaded here -->
+        <div class="video-embed" id="videoEmbed" style="display: none;">
+          <!-- Lazy-loaded iframe -->
+        </div>
+      </div>
+
+      <!-- Fallback Link -->
+      <div class="live-fallback">
+        <p>Problème avec la diffusion ? <a href="#" id="youtubeFallbackLink" target="_blank" rel="noopener noreferrer" class="link">Ouvrir sur YouTube →</a></p>
+      </div>
+
+      <!-- Live Schedule -->
+      
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <img src="./images/logo.png" alt="Logo" class="footer-logo" width="150" height="75">
+          <p class="footer-text">Guelmim-Oued Noun Investor Day 2025</p>
+        </div>
+        <div class="footer-section">
+          <h3 class="footer-title">Liens rapides</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html">Accueil</a></li>
+            <li><a href="./index.html#programme">Programme</a></li>
+            <li><a href="./live.html">Live</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3 class="footer-title">Contact</h3>
+          <p class="footer-contact">
+            <a href="mailto:contact@guelmim-investor-day.ma">contact@guelmim-investor-day.ma</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Guelmim-Oued Noun Investor Day. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/nav.js"></script>
+  
+  <script>
+    // Simple YouTube embed setup
+    document.addEventListener('DOMContentLoaded', function() {
+      const loadVideoBtn = document.getElementById('loadVideoBtn');
+      const videoPlaceholder = document.getElementById('videoPlaceholder');
+      const videoEmbed = document.getElementById('videoEmbed');
+      const youtubeFallbackLink = document.getElementById('youtubeFallbackLink');
+      
+      const youtubeId = 'jfKfPfyJRdk';
+      const youtubeUrl = `https://www.youtube.com/watch?v=${youtubeId}`;
+      const embedUrl = `https://www.youtube.com/embed/${youtubeId}?autoplay=1`;
+      
+      youtubeFallbackLink.href = youtubeUrl;
+      
+      loadVideoBtn.addEventListener('click', function() {
+        console.log('Button clicked!');
+        videoPlaceholder.style.display = 'none';
+        videoEmbed.style.display = 'block';
+        videoEmbed.innerHTML = `
+          <iframe
+            width="100%"
+            height="100%"
+            src="${embedUrl}"
+            title="Guelmim-Oued Noun Investor Day Live"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        `;
+      });
+    });
+  </script>
+</body>
+</html>
