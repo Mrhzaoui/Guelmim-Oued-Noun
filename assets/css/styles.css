@@ -414,8 +414,13 @@ img[data-src] {
 }
 
 .logo img {
-  height: 60px;
+  height: 70px;
   width: auto;
+  transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+  transform: scale(1.05);
 }
 
 /* Desktop Navigation */
@@ -522,7 +527,7 @@ img[data-src] {
   }
   
   .logo img {
-    height: 65px;
+    height: 50px;
   }
   
   .mobile-menu-toggle {
