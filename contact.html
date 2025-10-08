@@ -22,11 +22,11 @@
         <nav class="nav" aria-label="Navigation principale">
           <ul class="nav-list">
             <li><a href="./index.html" class="nav-link">Accueil</a></li>
-            <li><a href="./index.html#contexte" class="nav-link">Contexte</a></li>
-            <li><a href="./index.html#president" class="nav-link">Mot de la Présidente</a></li>
-            <li><a href="./index.html#programme" class="nav-link">Programme</a></li>
+            <li><a href="./index.html#contexte" class="nav-link">À propos</a></li>
+            <li><a href="./index.html#programme" class="nav-link">Agenda</a></li>
             <li><a href="./index.html#speakers" class="nav-link">Intervenants</a></li>
-            <li><a href="./live.html" class="nav-link nav-link--live">Live</a></li>
+            <li><a href="./edition1.html" class="nav-link">Édition 1</a></li>
+            <li><a href="./live.html" class="nav-link nav-link--live">🔴 Live</a></li>
             <li><a href="./contact.html" class="nav-link nav-link--active">Contact</a></li>
           </ul>
         </nav>
@@ -80,6 +80,28 @@
                 aria-describedby="contactEmailError"
               >
               <span class="form-error" id="contactEmailError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactOrganisme">Organisme</label>
+              <input 
+                type="text" 
+                id="contactOrganisme" 
+                name="organisme"
+                aria-describedby="contactOrganismeError"
+              >
+              <span class="form-error" id="contactOrganismeError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactPhone">Téléphone</label>
+              <input 
+                type="tel" 
+                id="contactPhone" 
+                name="phone"
+                aria-describedby="contactPhoneError"
+              >
+              <span class="form-error" id="contactPhoneError" role="alert"></span>
             </div>
 
             <div class="form-group">
@@ -138,7 +160,7 @@
               </svg>
               <div>
                 <h3>Email</h3>
-                <p><a href="mailto:contact@guelmim-investor-day.ma" id="contactEmailLink">contact@guelmim-investor-day.ma</a></p>
+                <p><a href="mailto:contact@guelmiminvestorday.com" id="contactEmailLink">contact@guelmiminvestorday.com</a></p>
               </div>
             </div>
 
@@ -148,8 +170,8 @@
                 <circle cx="12" cy="10" r="3"></circle>
               </svg>
               <div>
-                <h3>Adresse</h3>
-                <p>Région Guelmim-Oued Noun<br>Guelmim, Maroc</p>
+                <h3>Lieu</h3>
+                <p>Palais des Congrès<br>Guelmim, Maroc</p>
               </div>
             </div>
 
@@ -162,18 +184,9 @@
               </svg>
               <div>
                 <h3>Date de l'événement</h3>
-                <p>26 Octobre 2025<br>09:30 - 18:00 (GMT+1)</p>
+                <p>Vendredi 05 Décembre 2025<br>09:30 - 22:00 (GMT+1)</p>
               </div>
             </div>
-          </div>
-
-          <!-- Mailto Fallback -->
-          <div class="mailto-fallback">
-            <h3>Alternative : Envoi direct par email</h3>
-            <p>Si le formulaire ne fonctionne pas, vous pouvez nous contacter directement :</p>
-            <a href="mailto:contact@guelmim-investor-day.ma?subject=Contact depuis le site Investor Day" class="btn btn--secondary">
-              Ouvrir votre client email
-            </a>
           </div>
         </div>
       </div>
@@ -200,7 +213,7 @@
         <div class="footer-section">
           <h3 class="footer-title">Contact</h3>
           <p class="footer-contact">
-            <a href="mailto:contact@guelmim-investor-day.ma">contact@guelmim-investor-day.ma</a>
+            <a href="mailto:contact@guelmiminvestorday.com">contact@guelmiminvestorday.com</a>
           </p>
         </div>
       </div>
