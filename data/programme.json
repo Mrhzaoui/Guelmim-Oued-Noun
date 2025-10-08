@@ -1,7 +1,7 @@
 {
   "days": [
     {
-      "date": "DAY 1 – 26 Octobre 2025",
+      "date": "DAY 1 – Vendredi 05 Décembre 2025",
       "items": [
         {
           "time": "09H30 - 10H00",
@@ -21,27 +21,27 @@
         {
           "time": "10H15 - 10H30",
           "title": "TED Talk « Reinventer le Maroc depuis ses régions »",
-          "description": "M. André AZOULAY, Conseiller de Sa Majesté le Roi"
+          "description": ""
         },
         {
           "time": "10H30 - 11H00",
           "title": "Fire-Side Chat « Régionalisation avancée : cap sur l'autonomie stratégique des territoires »",
-          "description": "M. Aziz AKHANNOUCH, Premier Ministre du Gouvernement Marocain • Mme Mbarka BOUAIDA, Président de l'Association des Régions du Maroc"
+          "description": ""
         },
         {
           "time": "11H00 - 11H30",
-          "title": "Fire-Side Chat « investir 2030: quelle vision nationale pour une économie ancrée localement ? »",
-          "description": "Mme Nadia FETTAK ALAOUI, Ministre des Finances et de l'Economie • M. Chakib AU, Président de la CGEM • Mme Mbarka BOUAIDA, Président de l'Association des Régions du Maroc"
+          "title": "Table ronde « Investir 2030 : quelle vision nationale pour une économie ancrée localement ? »",
+          "description": ""
         },
         {
           "time": "11H30 - 12H00",
           "title": "Focus 1 - Infrastructures & Intégration nationale",
-          "description": "Connectivité stratégique : infrastructures au service d'une intégration nationale résiliente - Intervenants : Nizar Baraka, Fouzi Lakjaa, Khalid Safir, TGCC"
+          "description": "Connectivité stratégique : infrastructures au service d'une intégration nationale résiliente"
         },
         {
           "time": "12H00 - 12H30",
           "title": "Focus 2 - Énergie & Souveraineté",
-          "description": "Souveraineté énergétique : accélérer la transition verte à partir des territoires - Intervenants : Leila Benali, MASEN, ONEE, TAQA Morocco"
+          "description": "Souveraineté énergétique : accélérer la transition verte à partir des territoires"
         },
         {
           "time": "12H30 - 12H45",
@@ -61,27 +61,27 @@
         {
           "time": "14H00 - 14H30",
           "title": "Focus 3 - Industrie & Investissement",
-          "description": "Made in Morocco : vers une industrie intégrée, territorialisée et compétitive - Intervenants : Ryad Mezzour, Karim Zidane, MEDZ, Renault Maroc"
+          "description": "Made in Morocco : vers une industrie intégrée, territorialisée et compétitive"
         },
         {
           "time": "14H30 - 15H00",
           "title": "Focus 4 - Agriculture verte",
-          "description": "Green Generation: souveraineté alimentaire et transition agricole à l'échelle régionale - Intervenants : Ahmed Bouari, OCP, CMGP, SOWIT"
+          "description": "Green Generation: souveraineté alimentaire et transition agricole à l'échelle régionale"
         },
         {
           "time": "15H00 - 15H30",
           "title": "Focus 5 - Tourisme & Territoires",
-          "description": "Tourisme stratégique: construire une attractivité territoriale ancrée et durable - Intervenants : Fatim-Zahra Ammor, CNT, Maroc PME"
+          "description": "Tourisme stratégique: construire une attractivité territoriale ancrée et durable"
         },
         {
           "time": "15H30 - 16H00",
           "title": "Focus 6 - Économie bleue",
-          "description": "Économie bleue : structurer la valorisation maritime comme levier de croissance régionale - Intervenants : ANP, Tanger Med, Marsa Maroc, AML"
+          "description": "Économie bleue : structurer la valorisation maritime comme levier de croissance régionale"
         },
         {
           "time": "16H00 - 16H30",
           "title": "Focus 7 - Catalyseurs régionaux",
-          "description": "Nouveaux moteurs du développement régional: numérique, santé, éducation, culture et jeunesse - Intervenants : ADD, Akdital, UM6P, NiJ Maroc, start-ups locales"
+          "description": "Nouveaux moteurs du développement régional: numérique, santé, éducation, culture et jeunesse"
         },
         {
           "time": "16H30 - 18H00",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "date": "DAY 2 – 27 Octobre 2025",
+      "date": "DAY J-1 – Jeudi 04 Décembre 2025",
       "items": [
         {
           "time": "10H00 - 10H30",
