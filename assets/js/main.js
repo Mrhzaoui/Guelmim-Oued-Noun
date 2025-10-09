@@ -357,5 +357,5 @@ document.addEventListener('DOMContentLoaded', async () => {
   initMobileMenu();
   initSmoothScroll();
   
-  console.log('✓ Guelmim-Oued Noun Investor Day site loaded');
+  console.log('✓ Guelmim Oued-Noun Investor Day site loaded');
 });

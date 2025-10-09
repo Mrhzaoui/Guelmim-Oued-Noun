@@ -1,11 +1,11 @@
 {
   "site": {
-    "title": "Guelmim-Oued Noun Investor Day - 2ème Édition",
+    "title": "Guelmim Oued-Noun Investor Day - 2ème Édition",
     "description": "Vous êtes un investisseur ou un opérateur économique ? Rejoignez l'Investor Day GON - 2ème édition ! Énergies renouvelables, Infrastructure, Agriculture, Économie bleue.",
     "keywords": "Guelmim, Oued Noun, Investor Day, investissement, hydrogène vert, économie bleue, agriculture durable, énergies renouvelables"
   },
   "hero": {
-    "title": "GUELMIM-OUED NOUN",
+    "title": "Guelmim Oued-Noun",
     "subtitle": "INVESTOR DAY - ÉDITION N°2",
     "date": "VENDREDI 05 DÉCEMBRE 2025",
     "location": "Palais des Congrès, Guelmim",
@@ -14,7 +14,7 @@
   },
   "contexte": {
     "title": "Contexte de l'événement",
-    "text": "Forte du succès de sa première édition, la région Guelmim-Oued Noun organise l'Investor Day – Édition N°2, confirmant son rôle de région sandbox pour une mise en œuvre territorialisée des politiques nationales.\n\nDotée d'un potentiel exceptionnel aux portes du Sahara, entre l'Atlantique et le Haut Atlas, GON attire une demande croissante d'investisseurs souhaitant planifier leur implantation dans des secteurs clés : énergies renouvelables (hydrogène vert - Green H₂ Valley), économie bleue, agriculture durable et infrastructure.\n\nSa position stratégique sur le corridor transsaharien Tanger-Lagos, la proximité du port de Tarfaya et des futurs pôles logistiques de Dakhla Atlantique, ainsi que son potentiel solaire et éolien élevé, font de Guelmim-Oued Noun une destination incontournable pour les investisseurs visionnaires."
+    "text": "Forte du succès de sa première édition, la région Guelmim Oued-Noun organise l'Investor Day – Édition N°2, confirmant son rôle de région sandbox pour une mise en œuvre territorialisée des politiques nationales.\n\nDotée d'un potentiel exceptionnel aux portes du Sahara, entre l'Atlantique et le Haut Atlas, GON attire une demande croissante d'investisseurs souhaitant planifier leur implantation dans des secteurs clés : énergies renouvelables (hydrogène vert - Green H₂ Valley), économie bleue, agriculture durable et infrastructure.\n\nSa position stratégique sur le corridor transsaharien Tanger-Lagos, la proximité du port de Tarfaya et des futurs pôles logistiques de Dakhla Atlantique, ainsi que son potentiel solaire et éolien élevé, font de Guelmim Oued-Noun une destination incontournable pour les investisseurs visionnaires."
   },
   "president": {
     "name": "Mme Mbarka BOUAIDA",
@@ -26,7 +26,7 @@
   "slides": [
     {
       "image": "Investor day.png",
-      "alt": "Guelmim-Oued Noun Investor Day - 2ème Édition"
+      "alt": "Guelmim Oued-Noun Investor Day - 2ème Édition"
     }
   ]
 }

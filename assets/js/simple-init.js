@@ -281,21 +281,21 @@ function openPresidentModal() {
   const presidentSpeech = `
     <h2>Message de Mme Mbarka BOUAIDA</h2>
     <p style="text-align: center; color: var(--color-accent); font-weight: 600; margin-bottom: 2rem;">
-      Présidente du Conseil Régional de Guelmim-Oued Noun
+      Présidente du Conseil Régional de Guelmim Oued-Noun
     </p>
     
     <div style="line-height: 1.8; color: var(--color-text);">
-      <p>Mesdames et Messieurs, c'est avec un immense plaisir et une grande fierté que je vous accueille à cette deuxième édition du Guelmim-Oued Noun Investor Day.</p>
+      <p>Mesdames et Messieurs, c'est avec un immense plaisir et une grande fierté que je vous accueille à cette deuxième édition du Guelmim Oued-Noun Investor Day.</p>
       
       <p>Notre région, carrefour stratégique entre l'Afrique subsaharienne et l'Europe, incarne aujourd'hui l'ambition d'un Maroc en pleine transformation.</p>
       
       <h3 style="color: var(--color-primary); margin-top: 2rem; margin-bottom: 1rem;">Une région aux potentialités exceptionnelles</h3>
       
-      <p>Guelmim-Oued Noun bénéficie d'atouts naturels et géostratégiques uniques. Nos vastes étendues désertiques recèlent d'immenses richesses.</p>
+      <p>Guelmim Oued-Noun bénéficie d'atouts naturels et géostratégiques uniques. Nos vastes étendues désertiques recèlent d'immenses richesses.</p>
       
       <p>Notre positionnement géographique privilégié fait de nous une porte d'entrée naturelle vers les marchés africains.</p>
       
-      <p><strong>Ensemble, construisons le Maroc de demain. Ensemble, faisons de Guelmim-Oued Noun un modèle de développement durable et inclusif.</strong></p>
+      <p><strong>Ensemble, construisons le Maroc de demain. Ensemble, faisons de Guelmim Oued-Noun un modèle de développement durable et inclusif.</strong></p>
       
       <p style="text-align: right; margin-top: 2rem;">
         <strong>Mbarka BOUAIDA</strong><br>
