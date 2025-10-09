@@ -645,22 +645,40 @@ img[data-src] {
   display: none;
 }
 
-/* Tablet version (iPad, tablets) */
-@media (min-width: 768px) and (max-width: 1024px) {
+/* Tablet Portrait (iPad Mini, iPad Air portrait) */
+@media (min-width: 768px) and (max-width: 834px) {
   .hero {
-    min-height: 350px;
-    max-height: 450px;
-    height: 55vh;
+    min-height: 280px;
+    max-height: 380px;
+    height: 40vh;
     margin-top: 85px;
   }
   
   .hero-banner {
     background-image: url('../../images/slides/Investor day.png');
+    background-size: cover;
+    background-position: center center;
+  }
+}
+
+/* Tablet Landscape & iPad Pro */
+@media (min-width: 835px) and (max-width: 1366px) {
+  .hero {
+    min-height: 250px;
+    max-height: 350px;
+    height: 35vh;
+    margin-top: 85px;
+  }
+  
+  .hero-banner {
+    background-image: url('../../images/slides/Investor day.png');
+    background-size: cover;
+    background-position: center center;
   }
 }
 
 /* Desktop version */
-@media (min-width: 1025px) {
+@media (min-width: 1367px) {
   .hero {
     min-height: 450px;
     max-height: 550px;
