@@ -55,7 +55,7 @@
         <div class="contact-form-container">
           <h2 class="section-title">Envoyez-nous un message</h2>
           
-          <form class="form contact-form" id="contactForm" method="POST" novalidate>
+          <form class="form contact-form" id="contactForm" method="POST" action="send-contact.php" novalidate>
             <div class="form-group">
               <label for="contactName">Nom complet <span class="required">*</span></label>
               <input 
@@ -134,12 +134,12 @@
               <p>✓ Votre message a été envoyé avec succès ! Nous vous répondrons dans les plus brefs délais.</p>
             </div>
 
-            <button type="submit" class="btn btn--primary btn--full">Envoyer le message</button>
-          </form>
+            <div class="form-loading" id="contactLoading" style="display: none;">
+              <p>⏳ Envoi en cours...</p>
+            </div>
 
-          <div class="form-note">
-            <p><small>📧 En cliquant sur "Envoyer le message", votre client email s'ouvrira avec le message pré-rempli.</small></p>
-          </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">Envoyer le message</button>
+          </form>
         </div>
 
         <!-- Contact Info -->
@@ -217,115 +217,8 @@
     </div>
   </footer>
 
-  <script type="module" src="./assets/js/nav.js"></script>
-  <script type="module">
-    // Contact form validation and submission
-    const form = document.getElementById('contactForm');
-    const successMessage = document.getElementById('contactSuccess');
-
-    function validateEmail(email) {
-      const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      return re.test(email);
-    }
-
-    function showError(fieldId, message) {
-      const errorSpan = document.getElementById(`${fieldId}Error`);
-      const input = document.getElementById(fieldId);
-      errorSpan.textContent = message;
-      input.setAttribute('aria-invalid', 'true');
-      input.classList.add('error');
-    }
-
-    function clearError(fieldId) {
-      const errorSpan = document.getElementById(`${fieldId}Error`);
-      const input = document.getElementById(fieldId);
-      errorSpan.textContent = '';
-      input.removeAttribute('aria-invalid');
-      input.classList.remove('error');
-    }
-
-    function clearAllErrors() {
-      ['contactName', 'contactEmail', 'contactSubject', 'contactMessage'].forEach(clearError);
-    }
-
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      clearAllErrors();
-      successMessage.style.display = 'none';
-
-      const name = document.getElementById('contactName').value.trim();
-      const email = document.getElementById('contactEmail').value.trim();
-      const subject = document.getElementById('contactSubject').value.trim();
-      const message = document.getElementById('contactMessage').value.trim();
-
-      let isValid = true;
-
-      if (!name) {
-        showError('contactName', 'Le nom est obligatoire');
-        isValid = false;
-      }
-
-      if (!email) {
-        showError('contactEmail', 'L\'email est obligatoire');
-        isValid = false;
-      } else if (!validateEmail(email)) {
-        showError('contactEmail', 'Veuillez entrer une adresse email valide');
-        isValid = false;
-      }
-
-      if (!subject) {
-        showError('contactSubject', 'L\'objet est obligatoire');
-        isValid = false;
-      }
-
-      if (!message) {
-        showError('contactMessage', 'Le message est obligatoire');
-        isValid = false;
-      }
-
-      if (isValid) {
-        // Use mailto instead of external service
-        const organisme = document.getElementById('contactOrganisme').value.trim();
-        const phone = document.getElementById('contactPhone').value.trim();
-        
-        // Build email body
-        let emailBody = `Nom: ${name}%0D%0A`;
-        emailBody += `Email: ${email}%0D%0A`;
-        if (organisme) emailBody += `Organisme: ${organisme}%0D%0A`;
-        if (phone) emailBody += `Téléphone: ${phone}%0D%0A`;
-        emailBody += `%0D%0A${message}`;
-        
-        // Open mailto link
-        window.location.href = `mailto:contact@guelmimouednouninvestorday.com?subject=${encodeURIComponent(subject)}&body=${emailBody}`;
-        
-        // Show success message
-        successMessage.style.display = 'block';
-        form.reset();
-        
-        // Scroll to success message
-        successMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      } else {
-        // Focus on first error field
-        const firstError = form.querySelector('[aria-invalid="true"]');
-        if (firstError) firstError.focus();
-      }
-    });
-
-    // Clear errors on input
-    ['contactName', 'contactEmail', 'contactSubject', 'contactMessage'].forEach(fieldId => {
-      document.getElementById(fieldId).addEventListener('input', () => clearError(fieldId));
-    });
-
-    // Load contact email from config
-    import { loadJSON } from './assets/js/main.js';
-    
-    loadJSON('./data/config.json').then(config => {
-      if (config.contactEmail) {
-        document.getElementById('contactEmailLink').textContent = config.contactEmail;
-        document.getElementById('contactEmailLink').href = `mailto:${config.contactEmail}`;
-      }
-    }).catch(console.error);
-  </script>
+  <!-- Contact Form Script -->
+  <script src="./assets/js/contact-form.js"></script>
   
   <!-- Navigation Script -->
   <script src="./assets/js/nav.js"></script>
