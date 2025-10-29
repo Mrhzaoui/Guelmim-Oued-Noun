@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // Simple Countdown
 function initSimpleCountdown() {
-  const eventDate = new Date('2025-12-05T09:30:00');
+  const eventDate = new Date('2026-01-23T09:30:00');
   
   function updateCountdown() {
     const now = new Date();

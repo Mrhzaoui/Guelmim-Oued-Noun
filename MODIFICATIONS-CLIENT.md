@@ -3,12 +3,7 @@
 ## ✅ TERMINÉ
 
 ### 1. Dates mises à jour
-- ✅ config.json : 05 décembre 2025
-- ✅ content.json : "05 DÉCEMBRE 2025"
-- ✅ programme.json : "DAY 1 – Vendredi 05 Décembre 2025" et "DAY J-1 – Jeudi 04 Décembre 2025"
-
-### 2. Titre "Édition N°2"
-- ✅ content.json : "INVESTOR DAY - ÉDITION N°2"
+ ✅ config.json : 23 janvier 2026
 - ✅ Lieu précisé : "Palais des Congrès, Guelmim"
 
 ### 3. Contexte revu
@@ -52,7 +47,7 @@ Investor Day – Édition N°2 de la Région Guelmim-Oued Noun,
 sous le thème : « Les Régions au cœur des Stratégies du Royaume : 
 Guelmim-Oued Noun, région sandbox pour une mise en œuvre 
 territorialisée des politiques nationales »,
-le 05 décembre 2025 au Palais des Congrès de Guelmim.
+le 23 janvier 2026 au Palais des Congrès de Guelmim.
 ```
 
 ### 9. Navigation (index.html)

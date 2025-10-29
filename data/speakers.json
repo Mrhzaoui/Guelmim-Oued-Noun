@@ -48,5 +48,18 @@
         "twitter": ""
       }
     }
+    ,
+    {
+      "slug": "khalid-safir",
+      "name": "M. Khalid SAFIR",
+      "title": "Directeur Général, Caisse de Dépôt et de Gestion (CDG)",
+  "image": "khalid safir.jpg",
+      "shortBio": "Directeur Général de la CDG, expert en financement de projets et développement territorial.",
+      "longBio": "Khalid SAFIR est Directeur Général de la Caisse de Dépôt et de Gestion (CDG). Il apporte une forte expérience en financement d'infrastructures, mobilisation de capitaux pour les territoires et soutien aux projets structurants. Il interviendra sur les panels relatifs au financement et aux partenariats public-privé.",
+      "social": {
+        "linkedin": "",
+        "twitter": ""
+      }
+    }
   ]
 }

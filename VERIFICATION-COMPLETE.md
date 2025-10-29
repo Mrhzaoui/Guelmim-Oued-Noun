@@ -8,12 +8,12 @@
 ## 📋 CHECKLIST COMPLÈTE
 
 ### ✅ 1. DATES MISES À JOUR → **TERMINÉ**
-- ✅ **config.json** : `eventStart: "2025-12-05T09:30:00"`
-- ✅ **content.json** : `date: "05 DÉCEMBRE 2025"`
+- ✅ **config.json** : `eventStart: "2025-12-17T09:30:00"`
+- ✅ **content.json** : `date: "17 DÉCEMBRE 2025"`
 - ✅ **programme.json** :
-  - Day 1 : "DAY 1 – Vendredi 05 Décembre 2025"
+  - Day 1 : "DAY 1 – Vendredi 17 Décembre 2025"
   - Day J-1 : "DAY J-1 – Jeudi 04 Décembre 2025"
-- ✅ **Countdown** : Automatiquement mis à jour vers 05 décembre 2025
+- ✅ **Countdown** : Automatiquement mis à jour vers 17 décembre 2025
 
 **Résultat** : ✅ Toutes les dates correctes partout
 
@@ -46,7 +46,7 @@ Contexte → Discours Royal → TITRE COMPLET (NOUVEAU) → Président → Progr
   <p>Sous le thème : « Les Régions au cœur des Stratégies du Royaume : 
   Guelmim-Oued Noun, région sandbox pour une mise en œuvre 
   territorialisée des politiques nationales »</p>
-  <p>📅 Le 05 décembre 2025</p>
+  <p>📅 Le 23 janvier 2026</p>
   <p>📍 Palais des Congrès de Guelmim</p>
 </section>
 ```
@@ -249,7 +249,7 @@ Accueil | À propos | Agenda | Intervenants | 🔴 Live | Contact
 
 ### Contenu
 - ✅ Ordre des sections correct
-- ✅ Dates affichées : 05 décembre 2025
+- ✅ Dates affichées : 23 janvier 2026
 - ✅ "Édition N°2" visible partout
 - ✅ Titre complet affiché après discours royal
 
@@ -318,7 +318,7 @@ Accueil | À propos | Agenda | Intervenants | 🔴 Live | Contact
 ### ✅ Tout est prêt !
 
 Toutes les modifications demandées ont été implémentées :
-- ✅ Dates changées vers 05 décembre 2025
+- ✅ Dates changées vers 23 janvier 2026
 - ✅ "Édition N°2" bien visible
 - ✅ Contenu réorganisé (Discours Royal avant Présidente)
 - ✅ Titre complet de l'événement ajouté

@@ -1746,7 +1746,7 @@ img[data-src] {
 
 @media (min-width: 1024px) {
   .speakers-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: var(--spacing-lg);
   }
 }
@@ -1999,6 +1999,101 @@ img[data-src] {
     margin-bottom: var(--spacing-sm);
   }
 }
+
+/* Save-the-date popup */
+.save-date-popup {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 10050;
+  max-width: 360px;
+  background: linear-gradient(180deg, #ffffff, #fbfbff);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.2);
+  transform: translateY(30px) scale(0.98);
+  opacity: 0;
+  transition: all 0.35s ease;
+  overflow: hidden;
+  border: 1px solid #e6e9f2;
+}
+
+.save-date-popup.visible {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.save-date-popup__inner {
+  padding: 1rem;
+  text-align: center;
+}
+
+.save-date-popup__close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  color: var(--color-text-light);
+}
+
+.save-date-popup h3 {
+  margin-top: 0.25rem;
+  font-size: 1.125rem;
+  color: var(--color-primary-dark);
+}
+
+.save-date-popup__date {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  margin: 0.25rem 0 0.5rem 0;
+}
+
+.save-date-popup__text {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  margin-bottom: 0.75rem;
+}
+
+.save-date-popup__actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.save-date-popup.hidden {
+  opacity: 0;
+  transform: translateY(20px) scale(0.98);
+}
+
+/* Partners / Sponsors */
+.partners {
+  padding: var(--spacing-lg) 0;
+  text-align: center;
+}
+
+.partners-grid {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.partners-grid img {
+  max-height: 64px;
+  max-width: 220px;
+  object-fit: contain;
+  opacity: 0.95;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.partners-grid img:hover {
+  transform: translateY(-4px);
+  opacity: 1;
+}
+
 
 @media (min-width: 768px) {
   .form-group {
