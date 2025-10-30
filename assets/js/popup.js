@@ -13,8 +13,9 @@ document.addEventListener('DOMContentLoaded', function () {
         <p class="save-date-popup__date">23 janvier 2026</p>
         <p class="save-date-popup__text">Réservez la date pour le Guelmim Oued-Noun Investor Day — 23 janvier 2026</p>
         <div class="save-date-popup__actions">
-          <a class="btn btn--primary" href="./contact.html">S'inscrire</a>
-          <button class="btn btn--link save-date-popup__dismiss">Plus tard</button>
+          <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSc5HkiDpOzuEzkx5-ns0mlZxeWGFNoh1jF4TpgQemCnIpDYwg/viewform" target="_blank" rel="noopener">S'inscrire</a>
+          <a class="btn btn-tertiary" href="./contact.html">Contactez-nous</a>
+          <button class="btn btn-secondary save-date-popup__close">Plus tard</button>
         </div>
       </div>
     `;
