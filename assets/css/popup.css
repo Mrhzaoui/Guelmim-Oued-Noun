@@ -1,0 +1,212 @@
+/* ======================================
+   Save the Date Popup - Bottom Right Toast
+   Clean, minimalist, fully responsive
+   ====================================== */
+
+.save-date-popup {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 340px;
+  max-width: calc(100vw - 40px); /* Prevent overflow */
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  z-index: 99999; /* Above everything including hero banner */
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+.save-date-popup.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: all;
+}
+
+.save-date-popup__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: #9ca3af;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.save-date-popup__close:hover {
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+.save-date-popup__header {
+  margin-bottom: 16px;
+}
+
+.save-date-popup__icon {
+  display: none; /* Icon removed as requested */
+}
+
+.save-date-popup__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 6px 0;
+  line-height: 1.3;
+  padding-right: 32px;
+}
+
+.save-date-popup__date {
+  font-size: 14px;
+  font-weight: 600;
+  color: #3b82f6;
+  margin: 0 0 8px 0;
+}
+
+.save-date-popup__text {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.5;
+  margin: 0 0 18px 0;
+}
+
+.save-date-popup__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.save-date-popup__btn {
+  width: 100%;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.save-date-popup__btn--primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+}
+
+.save-date-popup__btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+}
+
+.save-date-popup__btn--secondary {
+  background: #f8fafc;
+  color: #1e293b;
+  border: 1px solid #e2e8f0;
+}
+
+.save-date-popup__btn--secondary:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.save-date-popup__btn--text {
+  background: transparent;
+  color: #64748b;
+  padding: 8px;
+}
+
+.save-date-popup__btn--text:hover {
+  color: #1e293b;
+  background: #f8fafc;
+}
+
+/* ======================================
+   Responsive - Tablet
+   ====================================== */
+@media (max-width: 768px) {
+  .save-date-popup {
+    width: 320px;
+    max-width: calc(100vw - 40px);
+    right: 20px;
+    bottom: 20px;
+    padding: 18px;
+  }
+}
+
+/* ======================================
+   Responsive - Mobile
+   ====================================== */
+@media (max-width: 640px) {
+  .save-date-popup {
+    width: auto;
+    max-width: none;
+    right: 16px;
+    bottom: 16px;
+    left: 16px;
+    padding: 18px;
+    border-radius: 14px;
+  }
+}
+
+/* ======================================
+   Responsive - Small Mobile
+   ====================================== */
+@media (max-width: 480px) {
+  .save-date-popup {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    padding: 16px;
+  }
+  
+  .save-date-popup__title {
+    font-size: 16px;
+    padding-right: 28px;
+  }
+  
+  .save-date-popup__date,
+  .save-date-popup__text {
+    font-size: 13px;
+  }
+  
+  .save-date-popup__btn {
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+}
+
+/* ======================================
+   Responsive - Very Small Screens
+   ====================================== */
+@media (max-width: 360px) {
+  .save-date-popup {
+    padding: 14px;
+    right: 10px;
+    left: 10px;
+    bottom: 10px;
+  }
+  
+  .save-date-popup__title {
+    font-size: 15px;
+  }
+  
+  .save-date-popup__btn {
+    padding: 9px 14px;
+    font-size: 12px;
+  }
+}
+

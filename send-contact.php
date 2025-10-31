@@ -229,7 +229,7 @@ try {
             </div>
             <div class='footer'>
                 <p>Cet email a été envoyé depuis le formulaire de contact du site<br>
-                Guelmim Oued-Noun Investor Day 2025</p>
+                Guelmim Oued-Noun Investor Day 2026</p>
             </div>
         </div>
     </body>

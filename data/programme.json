@@ -1,107 +1,7 @@
 {
   "days": [
     {
-      "date": "JOUR 1 – Vendredi 23 Janvier 2026",
-      "items": [
-        {
-          "time": "09H30 - 10H00",
-          "title": "Accueil & enregistrement des participants",
-          "description": ""
-        },
-        {
-          "time": "10H00 - 10H05",
-          "title": "Mots de Bienvenue",
-          "description": ""
-        },
-        {
-          "time": "10H05 - 10H15",
-          "title": "Mots d'Ouverture",
-          "description": ""
-        },
-        {
-          "time": "10H15 - 10H30",
-          "title": "TED Talk : « Réinventer le Maroc depuis ses régions »",
-          "description": ""
-        },
-        {
-          "time": "10H30 - 11H00",
-          "title": "Fire-Side Chat : « Régionalisation avancée : cap sur l'autonomie stratégique des territoires »",
-          "description": ""
-        },
-        {
-          "time": "11H00 - 11H30",
-          "title": "Table Ronde : « Investir 2030 : quelle vision nationale pour une économie ancrée localement ? »",
-          "description": ""
-        },
-        {
-          "time": "11H30 - 11H45",
-          "title": "Présentation des atouts et du potentiel de la Région GON",
-          "description": ""
-        },
-        {
-          "time": "11H45 - 12H15",
-          "title": "Focus 1 – Infrastructures & Intégration nationale",
-          "description": "« Connectivité stratégique : infrastructures au service d'une intégration nationale résiliente »"
-        },
-        {
-          "time": "12H15 - 12H45",
-          "title": "Focus 2 – Énergie & Souveraineté",
-          "description": "« Souveraineté énergétique : accélérer la transition verte à partir des territoires »"
-        },
-        {
-          "time": "12H45 - 13H00",
-          "title": "Signature MoU",
-          "description": ""
-        },
-        {
-          "time": "13H00 - 13H15",
-          "title": "Conférence de presse",
-          "description": ""
-        },
-        {
-          "time": "13H15 - 14H15",
-          "title": "Déjeuner & Networking",
-          "description": ""
-        },
-        {
-          "time": "14H15 - 14H45",
-          "title": "Focus 3 – Industrie",
-          "description": "« Made in Morocco : vers une industrie intégrée, territorialisée et compétitive »"
-        },
-        {
-          "time": "14H45 - 15H15",
-          "title": "Focus 4 – Agriculture verte",
-          "description": "« Green Generation : souveraineté alimentaire et transition agricole à l'échelle régionale »"
-        },
-        {
-          "time": "15H15 - 15H45",
-          "title": "Focus 5 – Tourisme & Territoires",
-          "description": "« Tourisme stratégique : construire une attractivité territoriale ancrée et durable »"
-        },
-        {
-          "time": "15H45 - 16H15",
-          "title": "Focus 6 – Économie bleue",
-          "description": "« Économie bleue : structurer la valorisation maritime comme levier de croissance régionale »"
-        },
-        {
-          "time": "16H15 - 16H45",
-          "title": "Focus 7 – Catalyseurs régionaux",
-          "description": "« Nouveaux moteurs du développement régional : numérique, santé, éducation, culture et jeunesse »"
-        },
-        {
-          "time": "16H45 - 17H00",
-          "title": "Mots de Clôture",
-          "description": ""
-        },
-        {
-          "time": "17H00 - 18H00",
-          "title": "Networking Business to Business (B-to-B)",
-          "description": ""
-        }
-      ]
-    },
-    {
-      "date": "DAY J-1 – Jeudi 22 Janvier 2026",
+      "date": "22 JANVIER 2026",
       "items": [
         {
           "time": "10H00 - 10H30",
@@ -126,6 +26,81 @@
         {
           "time": "20H00 - 22H00",
           "title": "Cocktail Dînatoire & Networking Business to Business (B-to-B)",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "date": "23 JANVIER 2026",
+      "items": [
+        {
+          "time": "09H30 - 10H00",
+          "title": "Accueil & enregistrement des participants",
+          "description": ""
+        },
+        {
+          "time": "10H00 - 10H05",
+          "title": "Mots de Bienvenue",
+          "description": ""
+        },
+        {
+          "time": "10H05 - 10H15",
+          "title": "Mot d’Ouverture",
+          "description": ""
+        },
+        {
+          "time": "10H15 - 10H30",
+          "title": "TED Talk",
+          "description": "« Réinventer le Maroc depuis ses régions »"
+        },
+        {
+          "time": "10H30 - 11H00",
+          "title": "Fire-Side Chat",
+          "description": "« Régionalisation avancée : cap sur l'autonomie stratégique des territoires »"
+        },
+        {
+          "time": "11H00 - 11H30",
+          "title": "Fire-Side Chat",
+          "description": "« Investir 2030 : quelle vision nationale pour une économie ancrée localement ? »"
+        },
+        {
+          "time": "11H30 - 12H30",
+          "title": "Focus 1 - Infrastructures & Développement Territorial Intégré",
+          "description": "« Connectivité stratégique : infrastructures au service d’une intégration nationale résiliente et du développement des territoires »"
+        },
+        {
+          "time": "12H30 - 12H45",
+          "title": "Signature MoU",
+          "description": ""
+        },
+        {
+          "time": "12H45 - 13H00",
+          "title": "Conférence presse",
+          "description": ""
+        },
+        {
+          "time": "13H00 - 14H30",
+          "title": "Déjeuner & Networking",
+          "description": ""
+        },
+        {
+          "time": "14H30 - 15H30",
+          "title": "Focus 2 - Énergie & Souveraineté",
+          "description": "« Souveraineté énergétique : accélérer la transition énergétique verte à partir du potentiel des territoires »"
+        },
+        {
+          "time": "15H30 - 16H30",
+          "title": "Focus 3 - Economie Bleu, Verte & Tourisme Durable",
+          "description": "« Croissance durable et intégrée : Valoriser le potentiel marin, agricole et touristique dans une approche circulaire et durable »"
+        },
+        {
+          "time": "16H30 - 16H45",
+          "title": "Mot de Clôture",
+          "description": ""
+        },
+        {
+          "time": "16H30 - 18H00",
+          "title": "Networking Business to Business (B-to-B)",
           "description": ""
         }
       ]
